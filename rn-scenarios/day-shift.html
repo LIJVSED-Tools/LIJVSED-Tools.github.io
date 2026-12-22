@@ -54,6 +54,31 @@ button:hover{background:#475569}
 #play{min-width:100px;background:#0284c7;border-color:#0284c7}
 #scrub{flex:1;min-width:200px}
 .foot{font-size:11px;color:#64748b;margin-top:12px;line-height:1.5}
+@media (max-width:720px){
+  .wrap{padding:12px 10px 20px}
+  h1{font-size:19px;line-height:1.25}
+  .top{flex-wrap:wrap;gap:8px;margin:10px 0}
+  #clock{font-size:34px;min-width:0}
+  #event{flex:1 1 100%;font-size:14px;min-height:0;padding:10px 12px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+  .stat{padding:8px 10px;min-width:0}
+  .stat .v{font-size:22px}
+  .stat .v small{font-size:12px}
+  .teams{grid-template-columns:minmax(0,1fr);gap:12px}
+  .team{padding:10px 8px 8px;min-width:0}
+  .team h2{flex-wrap:wrap;gap:2px 8px;margin-bottom:24px}
+  .plot{height:190px;gap:6px;padding-left:26px}
+  .names{gap:6px;padding-left:26px}
+  .val{font-size:15px}
+  .badge{font-size:22px}
+  .chartbox{padding:10px 8px}
+  #chart{height:220px}
+  .legend{gap:6px 12px;font-size:11px}
+  .controls{gap:8px;padding:10px}
+  .controls label{display:flex;align-items:center;gap:6px}
+  #scrub{flex:1 1 100%;min-width:0;height:32px}
+  button,select{min-height:44px;font-size:16px}
+}
 </style>
 </head>
 <body>
