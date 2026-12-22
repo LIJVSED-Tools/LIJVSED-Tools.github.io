@@ -77,7 +77,8 @@ button:hover{background:#475569}
   .controls{gap:8px;padding:10px}
   .controls label{display:flex;align-items:center;gap:6px}
   #scrub{flex:1 1 100%;min-width:0;height:32px}
-  .controls{position:sticky;bottom:0;z-index:5;box-shadow:0 -6px 16px rgba(15,23,42,.85)}
+  .controls:not(.extra){padding:8px 10px;gap:6px 8px}
+  .controls:not(.extra){position:sticky;bottom:0;z-index:5;box-shadow:0 -6px 16px rgba(15,23,42,.85)}
   button,select{min-height:44px;font-size:16px}
 }
 </style>
@@ -123,6 +124,8 @@ button:hover{background:#475569}
       <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
     </label>
     <input type="range" id="scrub" min="0" max="24" step="0.01" value="0">
+  </div>
+  <div class="controls extra">
     <label>11a RN break
       <select id="eve"><option value="20">5:00 – 6:30 PM</option><option value="21">5:30 – 7:00 PM</option></select>
     </label>
